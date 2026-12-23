@@ -1,0 +1,16 @@
+DEPLOYMENT NOTES
+
+This package uses clean internal routes:
+  /, /services, /clinic, /reviews, /faq, /contact, /book, /privacy, /terms
+
+For Vercel:
+1. Extract this ZIP.
+2. Import the extracted project folder into Vercel (or deploy it with the Vercel CLI).
+3. Ensure the folder containing index.html and vercel.json is the project root.
+4. Redeploy the project. Existing links will not change until the new deployment is live.
+
+Important:
+- The browser's native status preview can still show a URL when hovering over links. This package removes the .html filenames from internal link destinations; it cannot and should not suppress the browser's native link preview.
+- Booking currently opens a prefilled WhatsApp message using a placeholder phone number. Replace +91 00000 00000 with the clinic's verified WhatsApp number before going live.
+- This is a static website, not a database-backed application. A real backend requires an approved booking/database provider and credentials.
+- Replace YOUR-PRODUCTION-DOMAIN in sitemap.xml and robots.txt before submitting the sitemap.

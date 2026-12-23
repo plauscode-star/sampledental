@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- IMPORTANT: Replace YOUR-PRODUCTION-DOMAIN with the real HTTPS domain before submitting this sitemap. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-PRODUCTION-DOMAIN/index.html</loc></url>
-  <url><loc>https://YOUR-PRODUCTION-DOMAIN/services.html</loc></url>
-  <url><loc>https://YOUR-PRODUCTION-DOMAIN/clinic.html</loc></url>
-  <url><loc>https://YOUR-PRODUCTION-DOMAIN/reviews.html</loc></url>
-  <url><loc>https://YOUR-PRODUCTION-DOMAIN/faq.html</loc></url>
-  <url><loc>https://YOUR-PRODUCTION-DOMAIN/contact.html</loc></url>
-  <url><loc>https://YOUR-PRODUCTION-DOMAIN/book.html</loc></url>
-  <url><loc>https://YOUR-PRODUCTION-DOMAIN/privacy.html</loc></url>
-  <url><loc>https://YOUR-PRODUCTION-DOMAIN/terms.html</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/services</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/clinic</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/reviews</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/faq</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/contact</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/book</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/privacy</loc></url>
+  <url><loc>https://YOUR-PRODUCTION-DOMAIN/terms</loc></url>
 </urlset>
